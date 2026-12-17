@@ -1,0 +1,135 @@
+/* Application composition only. Source of color, type, spacing, radius and control metrics: OpenAI Apps SDK UI. */
+:root {
+  --hryu-surface:var(--gray-0);
+  --hryu-text:var(--color-text);
+  --hryu-muted:var(--color-text-secondary);
+  --hryu-outline:var(--alpha-15);
+  --hryu-divider:var(--alpha-10);
+  --hryu-panel-radius:var(--radius-2xl);
+  --hryu-unit:var(--spacing);
+  --hryu-gap-xs:var(--hryu-unit);
+  --hryu-gap-sm:calc(2 * var(--hryu-unit));
+  --hryu-gap-md:calc(3 * var(--hryu-unit));
+  --hryu-gap-lg:calc(4 * var(--hryu-unit));
+  --hryu-panel-padding:var(--hryu-gap-lg);
+  --hryu-shell-padding:var(--hryu-gap-lg);
+  --hryu-body-size:var(--font-text-md-size);
+  --hryu-body-line:var(--font-text-md-line-height);
+  --hryu-small-size:var(--font-text-sm-size);
+  --hryu-small-line:var(--font-text-sm-line-height);
+  --hryu-caption-size:var(--font-text-xs-size);
+  --hryu-caption-line:var(--font-text-xs-line-height);
+  --hryu-title-size:var(--font-heading-md-size);
+  --hryu-title-line:var(--font-heading-md-line-height);
+  --hryu-title-weight:var(--font-heading-md-weight);
+  --hryu-training-title-size:var(--font-text-sm-size);
+  --hryu-training-title-line:var(--font-text-sm-line-height);
+  --hryu-training-title-weight:var(--font-weight-medium);
+  --hryu-training-title-color:var(--hryu-muted);
+  --hryu-title-tracking:var(--font-heading-md-tracking);
+  --hryu-welcome-title-size:var(--font-heading-lg-size);
+  --hryu-welcome-title-line:var(--font-heading-lg-line-height);
+  --hryu-section-size:var(--font-heading-md-size);
+  --hryu-section-line:var(--font-heading-md-line-height);
+  --hryu-section-weight:var(--font-heading-md-weight);
+  --hryu-subtitle-size:var(--font-heading-xs-size);
+  --hryu-subtitle-line:var(--font-heading-xs-line-height);
+  --hryu-subtitle-weight:var(--font-heading-xs-weight);
+  --hryu-instruction-icon:var(--control-icon-size-2xl);
+  --hryu-step-height:var(--control-size-2xl);
+  /* Product-specific layout and supplied brand dimensions; not alternative control tokens. */
+  --hryu-shell-max:32.5rem;
+  --hryu-welcome-max:27rem;
+  --hryu-wave-height:3.25rem;
+  --hryu-brand-width:148px;
+  --hryu-brand-quiet-width:132px;
+  --hryu-brand-quiet-scale:0.8918918919; /* 132 / 148, compatible with older WebKit */
+  --hryu-brand-height:32px;
+  --hryu-brand-motion:calc(2 * var(--transition-duration-basic));
+  --hryu-brand-ease:var(--cubic-move);
+  --hryu-welcome-icon:64px;
+  --hryu-welcome-icon-radius:22%;
+}
+@media(max-width:360px){:root{--hryu-shell-padding:var(--hryu-gap-md);--hryu-panel-padding:var(--hryu-gap-md);--hryu-title-size:var(--font-heading-sm-size);--hryu-title-line:var(--font-heading-sm-line-height)}}
+
+/* Layout only: standard OpenAI components retain their native visual styles. */
+html{color-scheme:light;background:var(--hryu-surface)}
+html[data-theme=dark]{color-scheme:dark}
+body{margin:0;color:var(--hryu-text);font-family:var(--font-sans);font-size:var(--hryu-body-size);line-height:var(--hryu-body-line)}
+*{box-sizing:border-box}
+.shell{max-width:var(--hryu-shell-max);margin:auto;padding:calc(var(--hryu-gap-lg) + env(safe-area-inset-top)) max(var(--hryu-shell-padding),env(safe-area-inset-right)) calc(var(--hryu-gap-lg) + var(--hryu-gap-sm) + env(safe-area-inset-bottom)) max(var(--hryu-shell-padding),env(safe-area-inset-left));display:flex;flex-direction:column;gap:var(--hryu-gap-lg);overflow-wrap:anywhere}
+header,.line,.metric{display:flex;justify-content:space-between;align-items:center;gap:var(--hryu-gap-sm);flex-wrap:wrap}
+h1,h2,h3,p{margin:0}
+h1{font-size:var(--hryu-title-size);font-weight:var(--hryu-title-weight);letter-spacing:var(--hryu-title-tracking);line-height:var(--hryu-title-line)}
+h2{font-size:var(--hryu-section-size);line-height:var(--hryu-section-line);font-weight:var(--hryu-section-weight)}
+h3{font-size:var(--hryu-subtitle-size);line-height:var(--hryu-subtitle-line);font-weight:var(--hryu-subtitle-weight)}
+.muted,footer{color:var(--hryu-muted)}
+.small{font-size:var(--hryu-small-size);line-height:var(--hryu-small-line)}
+.intro{display:grid;gap:var(--hryu-gap-sm)}
+.panel{border:1px solid var(--hryu-outline);border-radius:var(--hryu-panel-radius);padding:var(--hryu-panel-padding);display:flex;flex-direction:column;gap:var(--hryu-gap-md);min-width:0}
+.wave{width:100%;height:var(--hryu-wave-height);color:var(--hryu-muted);display:block}
+.metric{border-bottom:1px solid var(--hryu-divider);padding-bottom:var(--hryu-gap-sm);font-size:var(--hryu-small-size);line-height:var(--hryu-small-line)}
+.metric strong{font-variant-numeric:tabular-nums;font-weight:var(--font-weight-semibold)}
+.feedback{font-weight:var(--font-weight-medium)}
+.safety,footer{text-align:center}
+footer{font-size:var(--hryu-caption-size);line-height:var(--hryu-caption-line)}
+input[hidden]{display:none!important}
+button{max-width:100%}
+.shell,.shell>*,header>div,.line>*,.metric>*{min-width:0}
+header{flex-wrap:nowrap}
+header h1{min-width:0;overflow-wrap:normal}
+.brand-footer{display:flex;flex-direction:column;align-items:center;gap:var(--hryu-gap-xs);padding:var(--hryu-gap-sm) 0}
+.brand-welcome{display:block;width:var(--hryu-brand-width);height:auto;max-width:100%}
+/* SDK ghost Button supplies all interaction, focus and hit-area styles. Art only animates within a fixed slot. */
+.brand-art{display:block;position:relative;width:var(--hryu-brand-width);height:var(--hryu-brand-height);max-width:100%;direction:ltr;pointer-events:none}
+.brand-quiet,.brand-color{position:absolute;inset:0;display:block;width:100%;height:100%;transition:opacity var(--hryu-brand-motion) var(--hryu-brand-ease),transform var(--hryu-brand-motion) var(--hryu-brand-ease)}
+.brand-quiet{background:var(--hryu-muted);mask:url('./assets/logo-wordmark-quiet.svg') center/contain no-repeat;-webkit-mask:url('./assets/logo-wordmark-quiet.svg') center/contain no-repeat;transform:scale(var(--hryu-brand-quiet-scale));opacity:1}
+.brand-color{object-fit:contain;opacity:0;transform:scale(var(--hryu-brand-quiet-scale))}
+.brand-art[data-revealed=true] .brand-quiet{opacity:0;transform:scale(1)}
+.brand-art[data-revealed=true] .brand-color{opacity:1;transform:scale(1)}
+@media(prefers-reduced-motion:reduce){.brand-quiet,.brand-color{transition:none}}
+/* SDK exposes gutterSize. Keep full labels, allow the SDK's horizontal scrolling at extreme zoom. */
+.segments[data-block]{white-space:nowrap;overflow-x:auto;overflow-y:hidden;overflow-wrap:normal}
+.segments[data-block] [data-state]{flex:1 1 0;min-inline-size:max-content;white-space:nowrap;overflow-wrap:normal;word-break:normal}
+
+.sample-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:var(--hryu-gap-sm)}
+.sample-actions>*{min-width:0}
+.welcome{max-width:var(--hryu-welcome-max)}
+.welcome-heading{display:grid;justify-items:center;gap:var(--hryu-gap-xs);text-align:center;padding:var(--hryu-gap-sm) 0}
+.welcome-heading img{display:block;width:var(--hryu-welcome-icon);height:var(--hryu-welcome-icon);margin-bottom:var(--hryu-gap-sm);border-radius:var(--hryu-welcome-icon-radius)}
+.welcome-heading h1{font-size:var(--hryu-welcome-title-size);line-height:var(--hryu-welcome-title-line)}
+.install-steps{list-style:none;padding:0;margin:0;display:grid;gap:var(--hryu-gap-md)}
+.install-steps li{display:flex;align-items:center;gap:var(--hryu-gap-md);min-height:var(--hryu-step-height)}
+.install-steps li svg{flex:none;width:var(--hryu-instruction-icon);height:var(--hryu-instruction-icon);color:var(--hryu-muted)}
+.install-steps li span{min-width:0}
+.supplement{display:grid;gap:var(--hryu-gap-sm)}
+.supplement>.panel{margin:0}
+
+/* Direction is locale-driven. Acoustic time and fixed brand artwork are not mirrored. */
+html[dir=rtl] h1{letter-spacing:normal}
+header h1{overflow-wrap:anywhere}
+.wave{direction:ltr}
+.brand-footer img{direction:ltr}
+
+/* Owner-approved composition C: orientation label remains visually secondary. */
+.shell:not(.welcome)>header h1{font-size:var(--hryu-training-title-size);line-height:var(--hryu-training-title-line);font-weight:var(--hryu-training-title-weight);letter-spacing:normal;color:var(--hryu-training-title-color)}
+
+/* Quiet secondary action, aligned to the logical end (RTL-aware); native SDK geometry. */
+.training-header>button{flex:none}
+.share-notice{display:grid;gap:var(--hryu-gap-xs);overflow-wrap:anywhere}
+
+/* Responsive composition; retain SDK colors, shape, font, icon and minimum control size. */
+.shell {container-type:inline-size}
+.supplement {grid-template-columns:minmax(0,1fr)}
+.shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) {min-inline-size:0;max-inline-size:100%;white-space:normal;overflow-wrap:anywhere;min-block-size:var(--button-size);block-size:auto;padding-block:var(--hryu-gap-xs);line-height:var(--hryu-small-line)}
+.shell :is(button,a)[data-color][data-size] > span:last-child {min-inline-size:0;}
+.shell :is(button,a)[data-color][data-size] > span:last-child > span {min-inline-size:0;}
+.shell :is(button,a)[data-color][data-size] svg {flex-shrink:0}
+@container (max-width: 17rem) {
+ .sample-actions {grid-template-columns:minmax(0,1fr)}
+ .sample-actions > button[data-uniform] {justify-self:end}
+ .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) {padding-inline:var(--control-gutter-xs)}
+ .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) > span:last-child {flex-wrap:nowrap}
+ .supplement>button > span:last-child > svg:first-child {display:none}
+ .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) > span:last-child > span {flex:0 1 auto;max-inline-size:100%;overflow-wrap:anywhere}
+}
