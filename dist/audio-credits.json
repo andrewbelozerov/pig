@@ -1,181 +1,907 @@
 {
+  "standard": "AUDIO-02 v1.1",
+  "status": "TECHNICALLY SELECTED / auditory gate open",
+  "modes": {
+    "short": [
+      "short-pig-01",
+      "short-human-02",
+      "short-pig-03"
+    ],
+    "long": [
+      "long-pig-04",
+      "long-human-05",
+      "long-pig-06",
+      "long-human-07"
+    ],
+    "series": [
+      "series-pig-08",
+      "series-human-09",
+      "series-pig-10",
+      "series-human-11"
+    ]
+  },
   "clips": [
     {
-      "file": "human-short-01.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "a59701f9d81c37c1747504fec8209c1b9593bd86eaa9743968104dbe4fab465c",
-      "start": 5.46,
-      "end": 5.74,
-      "seconds": 0.28,
-      "mode": "short",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-short-02.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "a9c249929aa2f6bfafed6a2c39dbd5cb5a9631760372f18f6123a6a95f70a050",
-      "start": 5.98,
-      "end": 6.3,
-      "seconds": 0.32,
-      "mode": "short",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-short-03.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "fd289caea82655035d0f619b67f792c3c01237762c0441c5b6b285b9f6bee204",
-      "start": 14.84,
-      "end": 15.16,
-      "seconds": 0.32,
-      "mode": "short",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-long-10.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "4375e8feb0d3dbe3c5eb33aeda635036cbc846ce42c59380c725ad23795c546b",
-      "start": 19.52,
-      "end": 20.28,
-      "seconds": 0.76,
-      "mode": "long",
-      "subject": "human",
-      "review": "automatic candidate; one event under application analysis; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-long-05.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "e7a2c808136eababe3a94a33decef64d9e181c6ad6a37e810295a2f037e15993",
-      "start": 0.26,
-      "end": 1.06,
-      "seconds": 0.8,
-      "mode": "long",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-long-11.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "ba28c6a0bd485c029a1b7b0e381f7a0b595be47ae5fd66624d15303cac13c87f",
-      "start": 7.36,
-      "end": 8.0,
-      "seconds": 0.64,
-      "mode": "long",
-      "subject": "human",
-      "review": "automatic candidate; one event under application analysis; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-series-07.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "185532df256026c54519a9adb476b62b16c3758771d44712df1292787b5e6ede",
-      "start": 0.26,
-      "end": 2.32,
-      "seconds": 2.06,
-      "mode": "series",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-series-08.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "b34fba835d2ad1c3d21ddf46b183997de1f60ad49d6b9a515ed02efe70605596",
-      "start": 2.72,
-      "end": 5.74,
-      "seconds": 3.02,
-      "mode": "series",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "human-series-09.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Man_grunts_like_pig.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Man_grunts_like_pig.ogg",
-      "author": "stilgar",
-      "license": "Public Domain",
-      "source_sha256": "f99a74620cd48d1c1d998e58b6d57dac43b7043e6d0129f96f8389f7728cacd6",
-      "sha256": "f1bb0951681baaec0880270c96e6ee59a798de419dd30839cbd9c3d665ee98cc",
-      "start": 5.98,
-      "end": 8.0,
-      "seconds": 2.02,
-      "mode": "series",
-      "subject": "human",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
-    },
-    {
-      "file": "pig-short-01.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Pig_grunt_-_Erdie.ogg",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Pig_grunt_-_Erdie.ogg",
-      "author": "Erdie",
-      "license": "CC BY 3.0",
-      "source_sha256": "1c3d7b63b87e4d85c0db20e0649e72fe4ba2aa9fd8da11424b23e8deb9c6fa37",
-      "sha256": "55a72d4c4fcde3025e9d62854c10c4fa42b34e5b7b3f3952be27701e2f2a82bb",
-      "start": 0.0,
-      "end": 0.6550625,
-      "seconds": 0.6550625,
+      "id": "short-pig-01",
+      "file": "short-pig-01.wav",
       "mode": "short",
       "subject": "pig",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
+      "source_id": "P01",
+      "author": "gibarroule",
+      "license": "CC0",
+      "page": "https://freesound.org/people/gibarroule/sounds/365135/",
+      "source_sha256": "16a0f76e746dab00b71c2e9a85be2ff3786c7cdd0775e1d8bd6f239606cbca07",
+      "sha256": "8402b472ba5ad30ded0c6b44d4b43b628e0542321cc8b7d723e4c9042fd2c88b",
+      "seconds": 7.695125,
+      "start_sample": 5871,
+      "end_sample": 190554,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.244625,
+      "end_seconds": 7.93975,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 1.0157670108765011,
+      "peak_dbfs": -1.01,
+      "active_rms_dbfs": -23.13,
+      "background_to_p95": 0.007,
+      "energy_events": [
+        {
+          "start": 0.2,
+          "end": 0.54
+        },
+        {
+          "start": 1.52,
+          "end": 1.84
+        },
+        {
+          "start": 3.06,
+          "end": 3.24
+        },
+        {
+          "start": 5.34,
+          "end": 5.5
+        },
+        {
+          "start": 7.3,
+          "end": 7.42
+        }
+      ],
+      "low_band_median": 0.732,
+      "source_float_samples_ge_fullscale_pct": 0.0,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Several spaced brief impulses; documented single pig; positive source reviews."
     },
     {
-      "file": "farm-short-01.wav",
-      "source": "https://commons.wikimedia.org/wiki/File:Domestic_pig_grunting.webm",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Domestic_pig_grunting.webm",
-      "author": "NatalieMaynor",
-      "license": "CC BY 2.0",
-      "source_sha256": "71eb56eccc625ed238fb1062d40878c7b5e0999a269d3acfe5ebc3e89032563a",
-      "sha256": "f68d8f8c93d6c96d7c0005114acb4ae6fafb308f9c58d75937c8ad993c136836",
-      "start": 5.88,
-      "end": 7.2,
-      "seconds": 1.32,
+      "id": "short-human-02",
+      "file": "short-human-02.wav",
+      "mode": "short",
+      "subject": "human",
+      "source_id": "H01",
+      "author": "Joseph Sardin",
+      "license": "CC0",
+      "page": "https://bigsoundbank.com/grumpy-pig-2-s1659.html",
+      "source_sha256": "78c80ed624cd81a71ed8dc860a524bff348de1db6c307233577605190878e05d",
+      "sha256": "9eeee4456f598d4ad849864c5a1fdb3bb552184266408888504e7ae5bcf723ea",
+      "seconds": 6.126042,
+      "start_sample": 547,
+      "end_sample": 147572,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.022792,
+      "end_seconds": 6.148833,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.8222976691981757,
+      "peak_dbfs": -1.65,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.013,
+      "energy_events": [
+        {
+          "start": 0.04,
+          "end": 0.28
+        },
+        {
+          "start": 0.54,
+          "end": 0.68
+        },
+        {
+          "start": 0.94,
+          "end": 1.06
+        },
+        {
+          "start": 1.36,
+          "end": 1.52
+        },
+        {
+          "start": 1.92,
+          "end": 2.08
+        },
+        {
+          "start": 2.28,
+          "end": 2.52
+        },
+        {
+          "start": 2.88,
+          "end": 3.08
+        },
+        {
+          "start": 3.36,
+          "end": 3.48
+        },
+        {
+          "start": 3.72,
+          "end": 3.86
+        },
+        {
+          "start": 4.1,
+          "end": 4.24
+        },
+        {
+          "start": 4.58,
+          "end": 4.72
+        },
+        {
+          "start": 5.0,
+          "end": 5.16
+        },
+        {
+          "start": 5.4,
+          "end": 5.56
+        },
+        {
+          "start": 5.76,
+          "end": 5.9
+        }
+      ],
+      "low_band_median": 1.0,
+      "source_float_samples_ge_fullscale_pct": 0.0401,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Dense train of short impulses; author explicitly records mouth imitation; source rating 9.6/10 (5 reviews)."
+    },
+    {
+      "id": "short-pig-03",
+      "file": "short-pig-03.wav",
       "mode": "short",
       "subject": "pig",
-      "review": "automatic candidate; listening required",
-      "changes": "trim, mono 16 kHz PCM, peak normalization"
+      "source_id": "P05",
+      "author": "tompallant",
+      "license": "CC0",
+      "page": "https://freesound.org/people/tompallant/sounds/257858/",
+      "source_sha256": "fb137c774c541c9388503896fc6238a5dec5f722b169e9cf6f204a641bc7b116",
+      "sha256": "1a182a8a3b452a33b0152d1288d95f8ed6189ed2ebe77884175a14574eab0277",
+      "seconds": 6.580417,
+      "start_sample": 11974,
+      "end_sample": 169904,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.498917,
+      "end_seconds": 7.079333,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.6455594197224234,
+      "peak_dbfs": -1.01,
+      "active_rms_dbfs": -20.72,
+      "background_to_p95": 0.021,
+      "energy_events": [
+        {
+          "start": 0.24,
+          "end": 0.46
+        },
+        {
+          "start": 0.74,
+          "end": 0.98
+        },
+        {
+          "start": 2.76,
+          "end": 3.04
+        },
+        {
+          "start": 3.48,
+          "end": 3.72
+        },
+        {
+          "start": 4.46,
+          "end": 4.72
+        },
+        {
+          "start": 6.1,
+          "end": 6.32
+        }
+      ],
+      "low_band_median": 0.952,
+      "source_float_samples_ge_fullscale_pct": 0.0323,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Six brief impulses; field recording. Background speech declared by author, acoustic screening only."
+    },
+    {
+      "id": "long-pig-04",
+      "file": "long-pig-04.wav",
+      "mode": "long",
+      "subject": "pig",
+      "source_id": "P08",
+      "author": "felix.blume",
+      "license": "CC0",
+      "page": "https://freesound.org/people/felix.blume/sounds/158746/",
+      "source_sha256": "f243f8a127895416615f2326892ee97a643a3ce8f332af0783e0495b7faffb89",
+      "sha256": "4c59c100986d6e9be6ce8ab2365879d3aa5128c28b08905f583765e4a444565c",
+      "seconds": 5.499458,
+      "start_sample": 2878,
+      "end_sample": 134865,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.119917,
+      "end_seconds": 5.619375,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.30797244308998784,
+      "peak_dbfs": -8.34,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.052,
+      "energy_events": [
+        {
+          "start": 0.28,
+          "end": 2.44
+        },
+        {
+          "start": 2.92,
+          "end": 4.1
+        },
+        {
+          "start": 4.42,
+          "end": 5.14
+        }
+      ],
+      "low_band_median": 0.995,
+      "source_float_samples_ge_fullscale_pct": 0.9698,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Three extended energy events near the beginning of a documented recording; no late sleep section."
+    },
+    {
+      "id": "long-human-05",
+      "file": "long-human-05.wav",
+      "mode": "long",
+      "subject": "human",
+      "source_id": "H03",
+      "author": "fernandesbljr",
+      "license": "CC0",
+      "page": "https://freesound.org/people/fernandesbljr/sounds/391306/",
+      "source_sha256": "03b65a722924ecf15f4435eec24a40685ee46e864346af03e3214bea3b7e8673",
+      "sha256": "fc2815c050e3ee37441c90a498c072c6768e41ef3d4cd71eaf0fadc6f8e91237",
+      "seconds": 4.66225,
+      "start_sample": 0,
+      "end_sample": 111894,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.0,
+      "end_seconds": 4.66225,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 1.104467714183975,
+      "peak_dbfs": -2.8,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.021,
+      "energy_events": [
+        {
+          "start": 0.16,
+          "end": 0.64
+        },
+        {
+          "start": 1.3,
+          "end": 1.46
+        },
+        {
+          "start": 1.66,
+          "end": 1.74
+        },
+        {
+          "start": 1.96,
+          "end": 2.1
+        },
+        {
+          "start": 2.26,
+          "end": 2.38
+        },
+        {
+          "start": 2.56,
+          "end": 2.7
+        },
+        {
+          "start": 2.88,
+          "end": 2.98
+        },
+        {
+          "start": 3.18,
+          "end": 3.3
+        },
+        {
+          "start": 3.5,
+          "end": 3.66
+        },
+        {
+          "start": 3.88,
+          "end": 4.56
+        }
+      ],
+      "low_band_median": 0.943,
+      "source_float_samples_ge_fullscale_pct": 0.0,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Two relatively extended events with shorter intervening ones; source explicitly labels imitation."
+    },
+    {
+      "id": "long-pig-06",
+      "file": "long-pig-06.wav",
+      "mode": "long",
+      "subject": "pig",
+      "source_id": "P05",
+      "author": "tompallant",
+      "license": "CC0",
+      "page": "https://freesound.org/people/tompallant/sounds/257858/",
+      "source_sha256": "fb137c774c541c9388503896fc6238a5dec5f722b169e9cf6f204a641bc7b116",
+      "sha256": "20dd5142f77582c0dacad52ad0163d8afc6055d450adce7edbe3f2cfc978fe31",
+      "seconds": 7.398917,
+      "start_sample": 345578,
+      "end_sample": 523152,
+      "source_decode_rate": 24000,
+      "start_seconds": 14.399083,
+      "end_seconds": 21.798,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.6451990773464281,
+      "peak_dbfs": -1.01,
+      "active_rms_dbfs": -22.98,
+      "background_to_p95": 0.036,
+      "energy_events": [
+        {
+          "start": 0.32,
+          "end": 0.6
+        },
+        {
+          "start": 0.98,
+          "end": 1.22
+        },
+        {
+          "start": 1.52,
+          "end": 1.74
+        },
+        {
+          "start": 2.14,
+          "end": 2.98
+        },
+        {
+          "start": 3.58,
+          "end": 3.84
+        },
+        {
+          "start": 5.58,
+          "end": 5.84
+        },
+        {
+          "start": 6.72,
+          "end": 7.04
+        }
+      ],
+      "low_band_median": 0.982,
+      "source_float_samples_ge_fullscale_pct": 0.0169,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "One relatively extended event and shorter surrounding events; background speech declared by author."
+    },
+    {
+      "id": "long-human-07",
+      "file": "long-human-07.wav",
+      "mode": "long",
+      "subject": "human",
+      "source_id": "H04",
+      "author": "Vaporpup",
+      "license": "CC0",
+      "page": "https://freesound.org/people/Vaporpup/sounds/571286/",
+      "source_sha256": "1c537261468396d27fcde7800d6e799530158d4a63157d54266b9b057aad9139",
+      "sha256": "efdcda95d0e92ba69e435cb68778bafb8eb3dab42931d6fc8deb7bfb0b3ce50e",
+      "seconds": 4.796125,
+      "start_sample": 107144,
+      "end_sample": 222251,
+      "source_decode_rate": 24000,
+      "start_seconds": 4.464333,
+      "end_seconds": 9.260458,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 1.0076458365373968,
+      "peak_dbfs": -1.01,
+      "active_rms_dbfs": -21.81,
+      "background_to_p95": 0.055,
+      "energy_events": [
+        {
+          "start": 0.46,
+          "end": 0.76
+        },
+        {
+          "start": 1.32,
+          "end": 1.48
+        },
+        {
+          "start": 1.6,
+          "end": 1.84
+        },
+        {
+          "start": 2.0,
+          "end": 2.12
+        },
+        {
+          "start": 2.58,
+          "end": 2.82
+        },
+        {
+          "start": 3.0,
+          "end": 3.42
+        },
+        {
+          "start": 3.92,
+          "end": 4.56
+        }
+      ],
+      "low_band_median": 0.921,
+      "source_float_samples_ge_fullscale_pct": 0.0,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Several impulses with a longer ending event; candidate for relative length, not continuous 5-second snort."
+    },
+    {
+      "id": "series-pig-08",
+      "file": "series-pig-08.wav",
+      "mode": "series",
+      "subject": "pig",
+      "source_id": "P01",
+      "author": "gibarroule",
+      "license": "CC0",
+      "page": "https://freesound.org/people/gibarroule/sounds/365135/",
+      "source_sha256": "16a0f76e746dab00b71c2e9a85be2ff3786c7cdd0775e1d8bd6f239606cbca07",
+      "sha256": "b7a4a1f012027f79afcd55b5c7a829488f922a0167117cab6f2c919828be3ac3",
+      "seconds": 9.578458,
+      "start_sample": 595220,
+      "end_sample": 825103,
+      "source_decode_rate": 24000,
+      "start_seconds": 24.800833,
+      "end_seconds": 34.379292,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 1.0919834142975262,
+      "peak_dbfs": -1.01,
+      "active_rms_dbfs": -23.78,
+      "background_to_p95": 0.012,
+      "energy_events": [
+        {
+          "start": 0.3,
+          "end": 0.8
+        },
+        {
+          "start": 2.42,
+          "end": 2.5
+        },
+        {
+          "start": 5.3,
+          "end": 5.5
+        },
+        {
+          "start": 6.06,
+          "end": 6.26
+        },
+        {
+          "start": 7.26,
+          "end": 7.46
+        },
+        {
+          "start": 9.08,
+          "end": 9.26
+        }
+      ],
+      "low_band_median": 0.876,
+      "source_float_samples_ge_fullscale_pct": 0.0,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Natural rhythm, including closely spaced pair; different source time than short clip."
+    },
+    {
+      "id": "series-human-09",
+      "file": "series-human-09.wav",
+      "mode": "series",
+      "subject": "human",
+      "source_id": "H04",
+      "author": "Vaporpup",
+      "license": "CC0",
+      "page": "https://freesound.org/people/Vaporpup/sounds/571286/",
+      "source_sha256": "1c537261468396d27fcde7800d6e799530158d4a63157d54266b9b057aad9139",
+      "sha256": "15e7febf0b873a54af2f0234dca6c417cbdd7aa23794acedfa709d03f8888627",
+      "seconds": 4.446333,
+      "start_sample": 0,
+      "end_sample": 106712,
+      "source_decode_rate": 24000,
+      "start_seconds": 0.0,
+      "end_seconds": 4.446333,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.5792513868495837,
+      "peak_dbfs": -4.6,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.045,
+      "energy_events": [
+        {
+          "start": 0.22,
+          "end": 0.36
+        },
+        {
+          "start": 0.46,
+          "end": 0.62
+        },
+        {
+          "start": 0.9,
+          "end": 1.04
+        },
+        {
+          "start": 1.14,
+          "end": 1.32
+        },
+        {
+          "start": 2.28,
+          "end": 2.38
+        },
+        {
+          "start": 2.64,
+          "end": 2.86
+        },
+        {
+          "start": 3.78,
+          "end": 4.3
+        }
+      ],
+      "low_band_median": 0.929,
+      "source_float_samples_ge_fullscale_pct": 0.0037,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Natural succession of short and longer events; source explicitly labels impersonation."
+    },
+    {
+      "id": "series-pig-10",
+      "file": "series-pig-10.wav",
+      "mode": "series",
+      "subject": "pig",
+      "source_id": "P08",
+      "author": "felix.blume",
+      "license": "CC0",
+      "page": "https://freesound.org/people/felix.blume/sounds/158746/",
+      "source_sha256": "f243f8a127895416615f2326892ee97a643a3ce8f332af0783e0495b7faffb89",
+      "sha256": "426b5bbb7a879ae513aca0e82079b8fd64a1d42ebd3faf5af86117b61f8a2e3a",
+      "seconds": 7.261333,
+      "start_sample": 153609,
+      "end_sample": 327881,
+      "source_decode_rate": 24000,
+      "start_seconds": 6.400375,
+      "end_seconds": 13.661708,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.41422783954929704,
+      "peak_dbfs": -5.71,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.049,
+      "energy_events": [
+        {
+          "start": 0.26,
+          "end": 1.06
+        },
+        {
+          "start": 1.84,
+          "end": 2.46
+        },
+        {
+          "start": 2.98,
+          "end": 3.3
+        },
+        {
+          "start": 3.88,
+          "end": 4.58
+        },
+        {
+          "start": 4.8,
+          "end": 5.06
+        },
+        {
+          "start": 5.92,
+          "end": 6.76
+        }
+      ],
+      "low_band_median": 0.989,
+      "source_float_samples_ge_fullscale_pct": 0.3173,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Several extended events in uninterrupted natural succession; source time distinct from long clip."
+    },
+    {
+      "id": "series-human-11",
+      "file": "series-human-11.wav",
+      "mode": "series",
+      "subject": "human",
+      "source_id": "H05",
+      "author": "hobomechanistic",
+      "license": "CC0",
+      "page": "https://freesound.org/people/hobomechanistic/sounds/836488/",
+      "source_sha256": "9a9cf96f390f93a72d40c00a6a603e5d28cc655b11ebaeab36666021da6cde6b",
+      "sha256": "c589a0b186415725d9251c139a01604f51e1080b14f800ea75949ee36e4ee20a",
+      "seconds": 6.667125,
+      "start_sample": 100992,
+      "end_sample": 261003,
+      "source_decode_rate": 24000,
+      "start_seconds": 4.208,
+      "end_seconds": 10.875125,
+      "sample_rate": 24000,
+      "channels": 1,
+      "format": "PCM16 WAV",
+      "gain": 0.5845606448085224,
+      "peak_dbfs": -3.73,
+      "active_rms_dbfs": -19.17,
+      "background_to_p95": 0.028,
+      "energy_events": [
+        {
+          "start": 0.28,
+          "end": 0.46
+        },
+        {
+          "start": 1.5,
+          "end": 1.74
+        },
+        {
+          "start": 1.84,
+          "end": 1.94
+        },
+        {
+          "start": 3.9,
+          "end": 4.1
+        },
+        {
+          "start": 5.98,
+          "end": 6.34
+        }
+      ],
+      "low_band_median": 0.979,
+      "source_float_samples_ge_fullscale_pct": 0.0131,
+      "classification": "acoustic proxy, not auditory classification",
+      "review": "PROVISIONAL — independent auditory review not performed",
+      "reason": "Several separated impulses; author identifies own voice imitation for a game; realism not independently established."
     }
   ],
-  "errors": []
+  "sources": [
+    {
+      "id": "P01",
+      "subject": "pig",
+      "author": "gibarroule",
+      "license": "CC0",
+      "page": "https://freesound.org/people/gibarroule/sounds/365135/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/365/365135_6659813-hq.mp3",
+      "file": "sources/P01.mp3",
+      "bytes": 710208,
+      "sha256": "16a0f76e746dab00b71c2e9a85be2ff3786c7cdd0775e1d8bd6f239606cbca07",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "36.960000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "H01",
+      "subject": "human",
+      "author": "Joseph Sardin",
+      "license": "CC0",
+      "page": "https://bigsoundbank.com/grumpy-pig-2-s1659.html",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://bigsoundbank.com/UPLOAD/mp3/1659.mp3",
+      "file": "sources/H01.mp3",
+      "bytes": 251748,
+      "sha256": "78c80ed624cd81a71ed8dc860a524bff348de1db6c307233577605190878e05d",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "6.264000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "P05",
+      "subject": "pig",
+      "author": "tompallant",
+      "license": "CC0",
+      "page": "https://freesound.org/people/tompallant/sounds/257858/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/257/257858_257367-hq.mp3",
+      "file": "sources/P05.mp3",
+      "bytes": 530016,
+      "sha256": "fb137c774c541c9388503896fc6238a5dec5f722b169e9cf6f204a641bc7b116",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "22.512000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "P08",
+      "subject": "pig",
+      "author": "felix.blume",
+      "license": "CC0",
+      "page": "https://freesound.org/people/felix.blume/sounds/158746/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/158/158746_1661766-hq.mp3",
+      "file": "sources/P08.mp3",
+      "bytes": 2471424,
+      "sha256": "f243f8a127895416615f2326892ee97a643a3ce8f332af0783e0495b7faffb89",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "122.856000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "H03",
+      "subject": "human",
+      "author": "fernandesbljr",
+      "license": "CC0",
+      "page": "https://freesound.org/people/fernandesbljr/sounds/391306/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/391/391306_7361845-hq.mp3",
+      "file": "sources/H03.mp3",
+      "bytes": 89952,
+      "sha256": "03b65a722924ecf15f4435eec24a40685ee46e864346af03e3214bea3b7e8673",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "4.704000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "H04",
+      "subject": "human",
+      "author": "Vaporpup",
+      "license": "CC0",
+      "page": "https://freesound.org/people/Vaporpup/sounds/571286/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/571/571286_11058236-hq.mp3",
+      "file": "sources/H04.mp3",
+      "bytes": 223152,
+      "sha256": "1c537261468396d27fcde7800d6e799530158d4a63157d54266b9b057aad9139",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "48000",
+            "channels": 1,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "9.312000"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    },
+    {
+      "id": "H05",
+      "subject": "human",
+      "author": "hobomechanistic",
+      "license": "CC0",
+      "page": "https://freesound.org/people/hobomechanistic/sounds/836488/",
+      "review": "NOT LISTENED",
+      "source_kind": "public listening copy",
+      "status": "downloaded",
+      "url": "https://cdn.freesound.org/previews/836/836488_3456955-hq.mp3",
+      "file": "sources/H05.mp3",
+      "bytes": 391608,
+      "sha256": "9a9cf96f390f93a72d40c00a6a603e5d28cc655b11ebaeab36666021da6cde6b",
+      "probe": {
+        "programs": [],
+        "streams": [
+          {
+            "codec_name": "mp3",
+            "sample_rate": "44100",
+            "channels": 2,
+            "side_data_list": [
+              {}
+            ]
+          }
+        ],
+        "format": {
+          "duration": "16.561633"
+        }
+      },
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_note": "Public listening copy (MP3), not lossless original"
+    }
+  ]
 }

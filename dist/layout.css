@@ -3,6 +3,8 @@
   --hryu-surface:var(--gray-0);
   --hryu-text:var(--color-text);
   --hryu-muted:var(--color-text-secondary);
+  --hryu-human:var(--color-text-info);
+  --hryu-wave-unplayed:var(--color-text-tertiary);
   --hryu-outline:var(--alpha-15);
   --hryu-divider:var(--alpha-10);
   --hryu-panel-radius:var(--radius-2xl);
@@ -133,3 +135,14 @@ header h1{overflow-wrap:anywhere}
  .supplement>button > span:last-child > svg:first-child {display:none}
  .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) > span:last-child > span {flex:0 1 auto;max-inline-size:100%;overflow-wrap:anywhere}
 }
+
+.wave-baseline{color:var(--hryu-outline)}
+.wave-played{color:var(--hryu-text)}
+
+/* Origin is metadata, not a status or action. Time always runs left to right. */
+.sample-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:var(--hryu-gap-sm)}
+.human-source{color:var(--hryu-human);font-weight:var(--font-weight-medium)}
+.media-time{font-variant-numeric:tabular-nums;white-space:nowrap;direction:ltr}
+.wave[data-active=true] .wave-unplayed{color:var(--hryu-wave-unplayed)}
+.wave[data-recording=true] .wave-unplayed{color:var(--hryu-muted)}
+.wave-played{stroke-width:1.5}
