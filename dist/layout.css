@@ -73,7 +73,7 @@ h3{font-size:var(--hryu-subtitle-size);line-height:var(--hryu-subtitle-line);fon
 .metric{border-bottom:1px solid var(--hryu-divider);padding-bottom:var(--hryu-gap-sm);font-size:var(--hryu-small-size);line-height:var(--hryu-small-line)}
 .metric strong{font-variant-numeric:tabular-nums;font-weight:var(--font-weight-semibold)}
 .feedback{font-weight:var(--font-weight-medium)}
-.safety,footer{text-align:center}
+footer{text-align:center}
 footer{font-size:var(--hryu-caption-size);line-height:var(--hryu-caption-line)}
 input[hidden]{display:none!important}
 button{max-width:100%}
@@ -132,7 +132,6 @@ header h1{overflow-wrap:anywhere}
  .sample-actions > button[data-uniform] {justify-self:end}
  .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) {padding-inline:var(--control-gutter-xs)}
  .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) > span:last-child {flex-wrap:nowrap}
- .supplement>button > span:last-child > svg:first-child {display:none}
  .shell :is(button,a)[data-color][data-size]:not([data-uniform]):not(.brand-button) > span:last-child > span {flex:0 1 auto;max-inline-size:100%;overflow-wrap:anywhere}
 }
 
@@ -146,3 +145,11 @@ header h1{overflow-wrap:anywhere}
 .wave[data-active=true] .wave-unplayed{color:var(--hryu-wave-unplayed)}
 .wave[data-recording=true] .wave-unplayed{color:var(--hryu-muted)}
 .wave-played{stroke-width:1.5}
+
+/* RC20: subordinate information and version to one quiet footer group. */
+.training-footer{padding:0;gap:normal}
+.footer-meta{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;inline-size:100%;column-gap:normal}
+.footer-meta>span{grid-column:2}
+.footer-meta>button{grid-column:3;justify-self:start}
+.supplement>.panel[hidden]{display:none}
+
