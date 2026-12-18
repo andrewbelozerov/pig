@@ -166,3 +166,12 @@ header h1{overflow-wrap:anywhere}
  .footer-meta>span{grid-column:2;max-inline-size:calc(100cqi - 2 * var(--control-size-2xl) - 2 * var(--hryu-gap-xs))}
  .footer-meta>button{grid-column:3;justify-self:start}
 }
+
+html.installed-pwa,html.installed-pwa body{overscroll-behavior-y:none}
+.update-notice{
+ position:fixed;z-index:20;top:calc(env(safe-area-inset-top,0px) + var(--hryu-gap-md));
+ left:50%;transform:translateX(-50%);width:max-content;max-width:90%;
+ padding:var(--hryu-gap-sm) var(--hryu-gap-md);text-align:center;
+ background:var(--hryu-surface);color:var(--hryu-text);pointer-events:none;
+ border:1px solid var(--hryu-outline);border-radius:var(--hryu-panel-radius)
+}
