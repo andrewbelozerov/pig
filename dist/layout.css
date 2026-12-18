@@ -146,10 +146,23 @@ header h1{overflow-wrap:anywhere}
 .wave[data-recording=true] .wave-unplayed{color:var(--hryu-muted)}
 .wave-played{stroke-width:1.5}
 
-/* RC20: subordinate information and version to one quiet footer group. */
-.training-footer{padding:0;gap:normal}
-.footer-meta{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;inline-size:100%;column-gap:normal}
-.footer-meta>span{grid-column:2}
-.footer-meta>button{grid-column:3;justify-self:start}
+/* Training only. Keep the disclosure in normal document flow. */
+.shell:not(.welcome){min-block-size:100vh;min-block-size:100dvh}
+.shell>.supplement{margin-block-start:auto}
+.training-footer{padding:0;flex-flow:row wrap;justify-content:space-between;column-gap:var(--hryu-gap-md);row-gap:normal}
+.footer-meta{display:flex;align-items:center;max-inline-size:100%;column-gap:var(--hryu-gap-xs)}
+.footer-meta>span{min-inline-size:0}
+.footer-meta>button{flex:none}
 .supplement>.panel[hidden]{display:none}
-
+@container (min-width:19rem){
+ .training-footer>.brand-button{margin-inline-start:-16px}
+ .training-footer .brand-art{transform:translateX(-13px)}
+ [dir=rtl] .training-footer .brand-art{transform:translateX(13px)}
+ .footer-meta{margin-inline-end:-14px}
+}
+@container (width < 19rem){
+ .training-footer{flex-direction:column}
+ .footer-meta{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);inline-size:100%}
+ .footer-meta>span{grid-column:2;max-inline-size:calc(100cqi - 2 * var(--control-size-2xl) - 2 * var(--hryu-gap-xs))}
+ .footer-meta>button{grid-column:3;justify-self:start}
+}
