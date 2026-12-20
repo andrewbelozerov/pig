@@ -205,4 +205,6 @@ html.installed-pwa,html.installed-pwa body{overscroll-behavior-y:none}
 .metric-pair-values>span{display:grid;min-width:0;gap:var(--hryu-gap-xs)}
 .metric-caption{font-size:var(--hryu-caption-size);line-height:var(--hryu-caption-line)}
 
-.animal-actions{display:flex;align-items:center;gap:4px;flex:none}.training-header{flex-wrap:wrap}
+.animal-actions{display:flex;align-items:center;gap:var(--hryu-gap-xs);flex:none}.training-header{flex-wrap:wrap}
+
+.animal-icon{display:inline-flex;align-items:center;justify-content:center;font-size:var(--hryu-instruction-icon);line-height:1}
