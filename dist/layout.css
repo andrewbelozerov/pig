@@ -1,5 +1,6 @@
 /* Application composition only. Source of color, type, spacing, radius and control metrics: OpenAI Apps SDK UI. */
 :root {
+  --hryu-pull-offset:0px;
   --hryu-surface:var(--gray-0);
   --hryu-text:var(--color-text);
   --hryu-muted:var(--color-text-secondary);
@@ -155,9 +156,7 @@ header h1{overflow-wrap:anywhere}
 .footer-meta>button{flex:none}
 .supplement>.panel[hidden]{display:none}
 @container (min-width:19rem){
- .training-footer>.brand-button{margin-inline-start:-16px}
- .training-footer .brand-art{transform:translateX(-13px)}
- [dir=rtl] .training-footer .brand-art{transform:translateX(13px)}
+ .training-footer>.brand-button{padding-inline:0;max-inline-size:100%}
  .footer-meta{margin-inline-end:-14px}
 }
 @container (width < 19rem){
@@ -175,3 +174,33 @@ html.installed-pwa,html.installed-pwa body{overscroll-behavior-y:none}
  background:var(--hryu-surface);color:var(--hryu-text);pointer-events:none;
  border:1px solid var(--hryu-outline);border-radius:var(--hryu-panel-radius)
 }
+
+.installed-pwa #root{overflow:clip}
+.installed-pwa .shell{transition:transform var(--hryu-brand-motion) var(--hryu-brand-ease)}
+.installed-pwa #root[data-pulling] .shell{transition:none;transform:translateY(var(--hryu-pull-offset))}
+@media(prefers-reduced-motion:reduce){
+ .installed-pwa .shell{transition:none}
+ .installed-pwa #root[data-pulling] .shell{transform:none}
+}
+/* L01: composition only; interactive controls are SDK Button/SegmentedControl. */
+.scenario-action,.reference-compact,.compact-player{display:flex;align-items:center;gap:var(--hryu-gap-sm);min-width:0}
+.scenario-action{flex-wrap:wrap;justify-content:space-between}
+.reference-label{flex:1;min-width:0;display:grid;gap:var(--hryu-gap-xs);font-size:var(--hryu-small-size)}
+.reference-label .sample-meta{justify-content:flex-start}
+.method-l01,.comparison-players{display:grid;gap:var(--hryu-gap-lg)}
+.method-l01>div{display:grid;gap:var(--hryu-gap-xs)}
+.method-l01 h3,.attempt-compact h3,.reference-full h3{font-size:var(--hryu-body-size);font-weight:var(--font-weight-medium);line-height:var(--hryu-body-line)}
+.compact-player .wave{flex:1;min-width:0;height:2rem}
+.compact-player>button,.reference-compact>button:first-child{flex:none}
+.attempt-compact{padding:var(--hryu-gap-md);gap:var(--hryu-gap-sm)}
+.comparison-players{gap:var(--hryu-gap-sm)}
+@container (max-width:17rem){.reference-compact{flex-wrap:wrap}.reference-label{flex-basis:50%}}
+.comparison-analysis{display:grid;gap:var(--hryu-gap-sm)}
+.comparison-analysis h2{font-size:var(--hryu-body-size);font-weight:var(--font-weight-medium);line-height:var(--hryu-body-line)}
+.comparison-analysis .feedback{font-weight:var(--font-weight-normal,400)}
+
+/* L01 optical correction: keep paired values in the same order as the players. */
+.metric-pair{align-items:center}
+.metric-pair-values{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--hryu-gap-sm);max-width:100%;text-align:end}
+.metric-pair-values>span{display:grid;min-width:0;gap:var(--hryu-gap-xs)}
+.metric-caption{font-size:var(--hryu-caption-size);line-height:var(--hryu-caption-line)}
