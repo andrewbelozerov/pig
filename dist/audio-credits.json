@@ -903,5 +903,538 @@
       "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "source_note": "Public listening copy (MP3), not lossless original"
     }
+  ],
+  "cat_candidates": [
+    {
+      "id": "short-cat-01",
+      "mode": "short",
+      "source_id": 488750,
+      "source": "https://freesound.org/people/Archos/sounds/488750/",
+      "author": "Archos",
+      "license": "CC0 1.0",
+      "source_sha256": "f2bbf7af1e3f78712e804107fc203c432d5b8e4c8dc3019ef036f98b96c2aa40",
+      "file": "library/short-cat-01.m4a",
+      "start": 0.65,
+      "end": 6.1,
+      "duration": 5.45,
+      "gain_db": 1.39,
+      "decoded_peak_dbfs": -2.95,
+      "sha256": "206ce60214326b9a3cdfe7679b2c7fc1f0dc4a1d225fdcbc3c506e3410ba9cee",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 0.95,
+          "end": 1.38,
+          "duration": 0.43,
+          "f0_median": 533,
+          "f0_p10": 471,
+          "f0_p90": 571,
+          "contour_semitones": 1.8
+        },
+        {
+          "start": 1.84,
+          "end": 2.33,
+          "duration": 0.49,
+          "f0_median": 571,
+          "f0_p10": 516,
+          "f0_p90": 615,
+          "contour_semitones": 3.0
+        },
+        {
+          "start": 2.97,
+          "end": 3.48,
+          "duration": 0.51,
+          "f0_median": 571,
+          "f0_p10": 533,
+          "f0_p90": 667,
+          "contour_semitones": 3.3
+        },
+        {
+          "start": 4.9,
+          "end": 5.44,
+          "duration": 0.54,
+          "f0_median": 571,
+          "f0_p10": 571,
+          "f0_p90": 615,
+          "contour_semitones": -0.3
+        }
+      ]
+    },
+    {
+      "id": "short-cat-02",
+      "mode": "short",
+      "source_id": 338819,
+      "source": "https://freesound.org/people/cabled_mess/sounds/338819/",
+      "author": "cabled_mess",
+      "license": "CC0 1.0",
+      "source_sha256": "f28c8efdcae56e19687c57ee1023fc876056400602349150c2f02aeff5ff10d7",
+      "file": "library/short-cat-02.m4a",
+      "start": 4.35,
+      "end": 9.5,
+      "duration": 5.15,
+      "gain_db": -1.47,
+      "decoded_peak_dbfs": -3.0,
+      "sha256": "b4a9ed75fe2882cf51a1a83ed56c3059401684095726aa9ed8e36fb2c3da358e",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 4.67,
+          "end": 5.15,
+          "duration": 0.48,
+          "f0_median": 381,
+          "f0_p10": 195,
+          "f0_p90": 410,
+          "contour_semitones": 0.8
+        },
+        {
+          "start": 6.44,
+          "end": 7.05,
+          "duration": 0.61,
+          "f0_median": 364,
+          "f0_p10": 170,
+          "f0_p90": 390,
+          "contour_semitones": -14.4
+        },
+        {
+          "start": 8.4,
+          "end": 9.09,
+          "duration": 0.69,
+          "f0_median": 356,
+          "f0_p10": 348,
+          "f0_p90": 364,
+          "contour_semitones": 0.0
+        }
+      ]
+    },
+    {
+      "id": "short-human-01",
+      "mode": "short",
+      "source_id": 455493,
+      "source": "https://freesound.org/people/Wrenasmir/sounds/455493/",
+      "author": "Wrenasmir",
+      "license": "CC0 1.0",
+      "source_sha256": "42e26633f14b1c6498eb4a1ddc110dbaafd17868cd8fb357e2bc22fd3a985ff3",
+      "file": "library/short-human-01.m4a",
+      "start": 2.65,
+      "end": 6.75,
+      "duration": 4.1,
+      "gain_db": 12.0,
+      "decoded_peak_dbfs": -4.71,
+      "sha256": "cdd4c3b982808df6bf6e9f242a39006920b17b5f841b94f6455235f350e870ff",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 2.9,
+          "end": 3.52,
+          "duration": 0.62,
+          "f0_median": 762,
+          "f0_p10": 640,
+          "f0_p90": 1333,
+          "contour_semitones": 3.9
+        },
+        {
+          "start": 3.97,
+          "end": 4.28,
+          "duration": 0.31,
+          "f0_median": 800,
+          "f0_p10": 762,
+          "f0_p90": 800,
+          "contour_semitones": 0.8
+        },
+        {
+          "start": 4.59,
+          "end": 5.07,
+          "duration": 0.48,
+          "f0_median": 800,
+          "f0_p10": 762,
+          "f0_p90": 842,
+          "contour_semitones": 1.7
+        },
+        {
+          "start": 5.37,
+          "end": 5.79,
+          "duration": 0.42,
+          "f0_median": 800,
+          "f0_p10": 800,
+          "f0_p90": 842,
+          "contour_semitones": 0.9
+        },
+        {
+          "start": 6.29,
+          "end": 6.51,
+          "duration": 0.22,
+          "f0_median": 1455,
+          "f0_p10": 1333,
+          "f0_p90": 1455,
+          "contour_semitones": 0.0
+        }
+      ]
+    },
+    {
+      "id": "long-cat-01",
+      "mode": "long",
+      "source_id": 414042,
+      "source": "https://freesound.org/people/nekoninja/sounds/414042/",
+      "author": "nekoninja",
+      "license": "CC0 1.0",
+      "source_sha256": "ea88d016c1ea2adf1c955b24388a168a752ca7cee462367317a2e910b2db18b0",
+      "file": "library/long-cat-01.m4a",
+      "start": 1.55,
+      "end": 7.05,
+      "duration": 5.5,
+      "gain_db": -5.22,
+      "decoded_peak_dbfs": -2.91,
+      "sha256": "f1a7f3026d0654f3ecc7265bb3f99f38144bff0d2152227cf8cc2ac5551e6637",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 1.73,
+          "end": 2.41,
+          "duration": 0.68,
+          "f0_median": 552,
+          "f0_p10": 457,
+          "f0_p90": 941,
+          "contour_semitones": -0.8
+        },
+        {
+          "start": 2.7,
+          "end": 4.17,
+          "duration": 1.47,
+          "f0_median": 485,
+          "f0_p10": 444,
+          "f0_p90": 1000,
+          "contour_semitones": -2.0
+        },
+        {
+          "start": 4.35,
+          "end": 5.12,
+          "duration": 0.77,
+          "f0_median": 525,
+          "f0_p10": 441,
+          "f0_p90": 593,
+          "contour_semitones": 1.2
+        },
+        {
+          "start": 5.23,
+          "end": 6.17,
+          "duration": 0.94,
+          "f0_median": 485,
+          "f0_p10": 421,
+          "f0_p90": 593,
+          "contour_semitones": -1.6
+        },
+        {
+          "start": 6.3,
+          "end": 6.68,
+          "duration": 0.38,
+          "f0_median": 516,
+          "f0_p10": 452,
+          "f0_p90": 1455,
+          "contour_semitones": 20.9
+        }
+      ]
+    },
+    {
+      "id": "long-cat-02",
+      "mode": "long",
+      "source_id": 814364,
+      "source": "https://freesound.org/people/Sadiquecat/sounds/814364/",
+      "author": "Sadiquecat",
+      "license": "CC0 1.0",
+      "source_sha256": "32a6bf80f775201e62ef4c485f8b6289b9047fb6b4cd5c3b455e82fdd1bb66b5",
+      "file": "library/long-cat-02.m4a",
+      "start": 0,
+      "end": 7.5,
+      "duration": 7.5,
+      "gain_db": -2.19,
+      "decoded_peak_dbfs": -3.33,
+      "sha256": "a6a5153450048692d38e651603686871d7cd97c72b242943c3a87722edbd8f62",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 0.06,
+          "end": 0.5,
+          "duration": 0.44,
+          "f0_median": 800,
+          "f0_p10": 302,
+          "f0_p90": 1067,
+          "contour_semitones": 5.0
+        },
+        {
+          "start": 0.99,
+          "end": 2.08,
+          "duration": 1.09,
+          "f0_median": 500,
+          "f0_p10": 471,
+          "f0_p90": 1135,
+          "contour_semitones": 9.8
+        },
+        {
+          "start": 6.96,
+          "end": 7.13,
+          "duration": 0.17,
+          "f0_median": 781,
+          "f0_p10": 458,
+          "f0_p90": 1208,
+          "contour_semitones": 2.8
+        }
+      ]
+    },
+    {
+      "id": "long-human-01",
+      "mode": "long",
+      "source_id": 272350,
+      "source": "https://freesound.org/people/soundguy528/sounds/272350/",
+      "author": "soundguy528",
+      "license": "CC0 1.0",
+      "source_sha256": "1c5b5877e7773a662e7ca25bf8b360e374e07c1d4eaf6c0446d9d42cec7d5a17",
+      "file": "library/long-human-01.m4a",
+      "start": 0,
+      "end": 5.8,
+      "duration": 5.8,
+      "gain_db": 8.62,
+      "decoded_peak_dbfs": -3.03,
+      "sha256": "023427631d63d6f2368d29e8c2ab8da81c10616a8d2d3ba19ed88508e4321bad",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 0.06,
+          "end": 0.86,
+          "duration": 0.8,
+          "f0_median": 410,
+          "f0_p10": 390,
+          "f0_p90": 450,
+          "contour_semitones": 1.8
+        },
+        {
+          "start": 1.59,
+          "end": 2.63,
+          "duration": 1.04,
+          "f0_median": 400,
+          "f0_p10": 381,
+          "f0_p90": 432,
+          "contour_semitones": 0.4
+        },
+        {
+          "start": 3.32,
+          "end": 4.38,
+          "duration": 1.06,
+          "f0_median": 390,
+          "f0_p10": 372,
+          "f0_p90": 421,
+          "contour_semitones": 1.9
+        },
+        {
+          "start": 4.97,
+          "end": 5.74,
+          "duration": 0.77,
+          "f0_median": 390,
+          "f0_p10": 356,
+          "f0_p90": 400,
+          "contour_semitones": 2.0
+        }
+      ]
+    },
+    {
+      "id": "series-cat-01",
+      "mode": "series",
+      "source_id": 756236,
+      "source": "https://freesound.org/people/Vrymaa/sounds/756236/",
+      "author": "Vrymaa",
+      "license": "CC0 1.0",
+      "source_sha256": "69be1782480e79c85790873d85d830d5714b4cf6d9a94c126648bcf8ff3db5d2",
+      "file": "library/series-cat-01.m4a",
+      "start": 0,
+      "end": 6.7,
+      "duration": 6.7,
+      "gain_db": 6.18,
+      "decoded_peak_dbfs": -3.34,
+      "sha256": "aaf9a647339eb686aa26548b43bcd87156671d1c804f8561cc0dddd53c95b02f",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 0.29,
+          "end": 1.23,
+          "duration": 0.94,
+          "f0_median": 640,
+          "f0_p10": 552,
+          "f0_p90": 889,
+          "contour_semitones": 1.9
+        },
+        {
+          "start": 1.87,
+          "end": 2.33,
+          "duration": 0.46,
+          "f0_median": 1000,
+          "f0_p10": 1000,
+          "f0_p90": 1067,
+          "contour_semitones": 0.0
+        },
+        {
+          "start": 2.92,
+          "end": 3.68,
+          "duration": 0.76,
+          "f0_median": 1105,
+          "f0_p10": 941,
+          "f0_p90": 1143,
+          "contour_semitones": -1.1
+        },
+        {
+          "start": 4.69,
+          "end": 4.89,
+          "duration": 0.2,
+          "f0_median": 1004,
+          "f0_p10": 941,
+          "f0_p90": 1067,
+          "contour_semitones": -2.2
+        },
+        {
+          "start": 5.63,
+          "end": 6.29,
+          "duration": 0.66,
+          "f0_median": 667,
+          "f0_p10": 615,
+          "f0_p90": 1067,
+          "contour_semitones": -9.2
+        }
+      ]
+    },
+    {
+      "id": "series-cat-02",
+      "mode": "series",
+      "source_id": 476918,
+      "source": "https://freesound.org/people/Luke100000/sounds/476918/",
+      "author": "Luke100000",
+      "license": "CC0 1.0",
+      "source_sha256": "2d71fd5d0ec446a6ed584b79a513f7b116270f0f31a9f7815a233a486246cb8c",
+      "file": "library/series-cat-02.m4a",
+      "start": 2,
+      "end": 8.85,
+      "duration": 6.85,
+      "gain_db": 2.97,
+      "decoded_peak_dbfs": -2.9,
+      "sha256": "46f1fc79dd014ce11bf9b6b9fc2f7fa13e08cbe11bd08e7271249af010d7dfc3",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 2.06,
+          "end": 2.61,
+          "duration": 0.55,
+          "f0_median": 941,
+          "f0_p10": 800,
+          "f0_p90": 1333,
+          "contour_semitones": -8.8
+        },
+        {
+          "start": 3.28,
+          "end": 3.55,
+          "duration": 0.27,
+          "f0_median": 1067,
+          "f0_p10": 632,
+          "f0_p90": 1067,
+          "contour_semitones": 13.1
+        },
+        {
+          "start": 3.87,
+          "end": 4.4,
+          "duration": 0.53,
+          "f0_median": 842,
+          "f0_p10": 762,
+          "f0_p90": 1455,
+          "contour_semitones": -4.7
+        },
+        {
+          "start": 4.93,
+          "end": 5.42,
+          "duration": 0.49,
+          "f0_median": 889,
+          "f0_p10": 762,
+          "f0_p90": 1333,
+          "contour_semitones": -2.2
+        },
+        {
+          "start": 6.05,
+          "end": 6.52,
+          "duration": 0.47,
+          "f0_median": 781,
+          "f0_p10": 727,
+          "f0_p90": 1143,
+          "contour_semitones": -1.8
+        },
+        {
+          "start": 7.03,
+          "end": 7.42,
+          "duration": 0.39,
+          "f0_median": 727,
+          "f0_p10": 696,
+          "f0_p90": 1143,
+          "contour_semitones": -3.5
+        },
+        {
+          "start": 7.95,
+          "end": 8.53,
+          "duration": 0.58,
+          "f0_median": 727,
+          "f0_p10": 696,
+          "f0_p90": 1333,
+          "contour_semitones": -5.2
+        }
+      ]
+    },
+    {
+      "id": "series-human-01",
+      "mode": "series",
+      "source_id": 272350,
+      "source": "https://freesound.org/people/soundguy528/sounds/272350/",
+      "author": "soundguy528",
+      "license": "CC0 1.0",
+      "source_sha256": "1c5b5877e7773a662e7ca25bf8b360e374e07c1d4eaf6c0446d9d42cec7d5a17",
+      "file": "library/series-human-01.m4a",
+      "start": 0,
+      "end": 5.8,
+      "duration": 5.8,
+      "gain_db": 8.62,
+      "decoded_peak_dbfs": -3.03,
+      "sha256": "023427631d63d6f2368d29e8c2ab8da81c10616a8d2d3ba19ed88508e4321bad",
+      "status": "candidate_pending_listening",
+      "events": [
+        {
+          "start": 0.06,
+          "end": 0.86,
+          "duration": 0.8,
+          "f0_median": 410,
+          "f0_p10": 390,
+          "f0_p90": 450,
+          "contour_semitones": 1.8
+        },
+        {
+          "start": 1.59,
+          "end": 2.63,
+          "duration": 1.04,
+          "f0_median": 400,
+          "f0_p10": 381,
+          "f0_p90": 432,
+          "contour_semitones": 0.4
+        },
+        {
+          "start": 3.32,
+          "end": 4.38,
+          "duration": 1.06,
+          "f0_median": 390,
+          "f0_p10": 372,
+          "f0_p90": 421,
+          "contour_semitones": 1.9
+        },
+        {
+          "start": 4.97,
+          "end": 5.74,
+          "duration": 0.77,
+          "f0_median": 390,
+          "f0_p10": 356,
+          "f0_p90": 400,
+          "contour_semitones": 2.0
+        }
+      ]
+    }
   ]
 }
