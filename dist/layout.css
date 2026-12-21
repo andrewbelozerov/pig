@@ -208,3 +208,6 @@ html.installed-pwa,html.installed-pwa body{overscroll-behavior-y:none}
 .animal-actions{display:flex;align-items:center;gap:var(--hryu-gap-xs);flex:none}.training-header{flex-wrap:wrap}
 
 .animal-icon{display:inline-flex;align-items:center;justify-content:center;font-size:var(--hryu-instruction-icon);line-height:1}
+
+.analytics-option{display:grid;gap:var(--hryu-gap-sm);padding-block:var(--hryu-gap-sm);border-block:1px solid var(--color-border);min-width:0}.analytics-option p{margin:0;overflow-wrap:anywhere}
+.analytics-option button{white-space:normal;height:auto;min-height:44px}
